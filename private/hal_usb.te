@@ -29,5 +29,3 @@ allow hal_usb sysfs_typec:file rw_file_perms;
 allow hal_usb sysfs_usb:file rw_file_perms;
 allow hal_usb sysfs_usb_pd:file rw_file_perms;
 
-get_prop(hal_usb, security_usb_mode_prop)
-
